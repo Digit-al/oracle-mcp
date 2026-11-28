@@ -1,0 +1,4 @@
+# Pinned to mcp 1.x : la 2.x renomme FastMCP en MCPServer et change l'API.
+mcp>=1.0,<2
+oracledb
+uvicorn

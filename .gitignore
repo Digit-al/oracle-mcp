@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Local runtime / logs
+logs/
+*.log
+.oracle-mcp.pid
+
+# Real local config (may contain secrets). Keep .env.example tracked.
+.env
